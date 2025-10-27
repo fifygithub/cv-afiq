@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV Afiq</title>
+
+  <!-- Bootstrap 5 CDN -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Icons + Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style/style.css" />
+
+  
+
+<body>
+  <!-- ====== NAVBAR ====== -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">CV Afiq</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navmenu"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navmenu">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#achievements">Achievements</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <button id="theme-toggle" class="btn btn-outline-light ms-3">🌙</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ====== HERO ====== -->
+  <header class="hero d-flex flex-column align-items-center justify-content-center text-center">
+    <div class="hero-content">
+      <img src="assets/images/afiq.jpg" class="profile-pic mb-3" alt="Afiq's photo">
+      <h2>Hello, I'm Afiq 👋</h2>
+      <p class="lead">A passionate learner and aspiring software developer from Universiti Teknologi PETRONAS.</p>
+      
+      <a href="assets/files/afiq.pdf" 
+      download="afiq.pdf" 
+      class="download-btn">
+      <i class="fas fa-file-download"></i> Download My CV
+    </a>
+    
+    </div>
+
+  </header>
+
+  <!-- ====== MAIN CONTENT WRAPPER ====== -->
+  <main id="cv-content" class="container mt-5 pt-5">
+
+    <!-- ABOUT -->
+    <section id="about" class="py-5 section-fade">
+      <h2 class="text-center mb-4 fw-bold">About Me</h2>
+      <p class="text-center mx-auto w-75">
+        I am an undergraduate student in Information Technology at Universiti Teknologi PETRONAS, currently in my first year, second semester.
+        Passionate about technology innovation, robotics, martial arts, and cybersecurity, I constantly seek opportunities to explore how
+        technology can shape a better and more connected world.
+        <span id="more-text">
+          I consider myself creative, disciplined, adaptable, and hardworking—qualities that allow me to perform effectively both independently
+          and as part of a team. I represented Malaysia at the World Taekwondo Tour (Thailand, bronze medal) and in an international robotics
+          competition (Vietnam, silver medal). At UTP, I serve as Head of the Media Department for the Down to Earth project, contribute to the
+          robotics team, and was awarded People’s Choice at SEDEX 2025.
+        </span>
+      </p>
+      <div class="text-center mt-3">
+        <button id="show-more-btn" class="btn btn-outline-primary">Show More</button>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="py-5 section-fade">
+      <h2 class="text-center mb-4 fw-bold">My Learning Journey</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card glass-card text-center p-4">
+            <h3>Primary School</h3>
+            <p>SK KUBUR PANJANG (2013 - 2018)</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card glass-card text-center p-4">
+            <h3>Secondary School</h3>
+            <p>MRSM PENDANG (2019 - 2023)</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card glass-card text-center p-4">
+            <h3>University</h3>
+            <p>UNIVERSITI TEKNOLOGI PETRONAS (Ongoing)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements" class="py-5 section-fade">
+      <h2 class="text-center mb-4 fw-bold">Achievements</h2>
+      <div class="row g-4">
+        <div class="col-md-4"><div class="card glass-card text-center p-4"><h3>Dean’s List Award</h3><p>Academic excellence (2024)</p></div></div>
+        <div class="col-md-4"><div class="card glass-card text-center p-4"><h3>SEDEX Innovation</h3><p>Top 10 in Tech Innovation</p></div></div>
+        <div class="col-md-4"><div class="card glass-card text-center p-4"><h3>OMC Participant</h3><p>Problem solving through coding</p></div></div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="py-5 section-fade">
+      <h2 class="text-center mb-4 fw-bold">💻 Coding Language Capabilities</h2>
+      <div class="skill mb-3"><p>Python</p><div class="progress"><div class="progress-bar" data-progress="90"></div></div></div>
+      <div class="skill mb-3"><p>C++</p><div class="progress"><div class="progress-bar" data-progress="70"></div></div></div>
+      <div class="skill mb-3"><p>Visual Basic</p><div class="progress"><div class="progress-bar" data-progress="85"></div></div></div>
+      <div class="skill mb-3"><p>HTML</p><div class="progress"><div class="progress-bar" data-progress="95"></div></div></div>
+      <div class="skill mb-3"><p>CSS</p><div class="progress"><div class="progress-bar" data-progress="90"></div></div></div>
+      <div class="skill mb-3"><p>JavaScript</p><div class="progress"><div class="progress-bar" data-progress="80"></div></div></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-5 text-center section-fade">
+      <h2 class="fw-bold mb-3">Contact Me</h2>
+      <p>Let’s connect on social media:</p>
+      <div class="d-flex justify-content-center gap-3">
+        <a href="https://www.instagram.com/hvyfiq" target="_blank" class="btn btn-outline-light">Instagram</a>
+        <a href="https://wa.me/60142706964" target="_blank" class="btn btn-outline-light">WhatsApp</a>
+        <a href="https://linkedin.com" target="_blank" class="btn btn-outline-light">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="text-center py-3 bg-dark text-light">
+    <p>© 2025 Afiq | Designed with ❤️</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
